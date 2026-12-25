@@ -45,7 +45,7 @@ public struct ValuePath: Equatable, Sendable, CustomStringConvertible {
 
 /// A schema node the model cannot write as structured output, because
 /// guided generation has no way to say "any object", and the encoding the
-/// bridge asks for instead (spec: rtemis-afm/wire#open-objects).
+/// bridge asks for instead.
 ///
 /// `DynamicGenerationSchema` describes objects by their properties. A JSON
 /// Schema `{"type": "object"}` with no `properties` keyword at all — an

@@ -6,7 +6,7 @@ import Foundation
 import FoundationModels
 
 /// Translates errors thrown by the FoundationModels framework into
-/// `BridgeError`s with an honest HTTP status (spec: rtemis-afm/wire#errors).
+/// `BridgeError`s with an honest HTTP status.
 ///
 /// The framework's errors (macOS 27 SDK, September 2026):
 ///
